@@ -1,0 +1,11 @@
+{
+  "name": "kutaisi-neighbourhoods",
+  "version": "1.0.0",
+  "description": "ქუთაისის უბნების შეფასების სისტემა",
+  "main": "server.js",
+  "scripts": {
+    "test": "node server.js"
+  },
+  "author": "",
+  "license": "ISC"
+}

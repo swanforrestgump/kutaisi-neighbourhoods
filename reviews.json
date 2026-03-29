@@ -1,0 +1,53 @@
+[
+  {
+    "id": "rev_1774791392665_mxwmn",
+    "neighborhoodId": "garejvari",
+    "neighborhoodName": "გარეჯვარი",
+    "scores": {
+      "parking": 5,
+      "green": 5,
+      "pollution": 5,
+      "transport": 5,
+      "safety": 5,
+      "infrastructure": 5
+    },
+    "comment": "",
+    "author": "ანონიმური",
+    "createdAt": "2026-03-29T13:36:32.665Z",
+    "date": "29.3.2026"
+  },
+  {
+    "id": "rev_1774791517249_kqd91",
+    "neighborhoodId": "tskaltubo_gza",
+    "neighborhoodName": "წყალტუბოს გზ.",
+    "scores": {
+      "parking": 5,
+      "green": 5,
+      "pollution": 5,
+      "transport": 5,
+      "safety": 5,
+      "infrastructure": 5
+    },
+    "comment": "",
+    "author": "ანონიმური",
+    "createdAt": "2026-03-29T13:38:37.249Z",
+    "date": "29.3.2026"
+  },
+  {
+    "id": "rev_1774791934275_1mhdx",
+    "neighborhoodId": "bagrati",
+    "neighborhoodName": "ბაგრატი",
+    "scores": {
+      "parking": 5,
+      "green": 5,
+      "pollution": 5,
+      "transport": 5,
+      "safety": 5,
+      "infrastructure": 5
+    },
+    "comment": "",
+    "author": "ანონიმური",
+    "createdAt": "2026-03-29T13:45:34.275Z",
+    "date": "29.3.2026"
+  }
+]
